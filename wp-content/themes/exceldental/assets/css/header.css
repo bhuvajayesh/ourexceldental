@@ -1,0 +1,159 @@
+.headermain {
+  padding: 40px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 9;
+}
+
+.site-header {
+  padding: 12px 40px;
+  border-radius: 100px;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(24px) saturate(180%) contrast(110%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%) contrast(110%);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .08), inset 0 1px 0 rgba(255, 255, 255, .4);
+}
+
+.logo-icon {
+  height: 70px;
+}
+
+.site-header .header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.site-header .primary-navigation {
+  flex: 1;
+  text-align: center;
+}
+
+.site-header .ourexceldental-menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: inline-flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.site-header .ourexceldental-menu li a {
+  font-size: 18px;
+  font-weight: 500;
+  color: #21252B;
+}
+
+.site-header .ourexceldental-menu li.current-menu-item>a,
+.site-header .ourexceldental-menu li.current-menu-parent>a,
+.site-header .ourexceldental-menu li.current-menu-parent .sub-menu .current-menu-item>a,
+.site-header .ourexceldental-menu li:hover>a {
+  color: #2E58EB;
+}
+
+.ourexceldental-menu .menu-item {
+  position: relative;
+}
+
+.ourexceldental-menu .menu-item .sub-menu {
+  -ms-transform: scaleY(0);
+  -webkit-transform: scaleY(0);
+  transform: scaleY(0);
+  -ms-transform-origin: 0 0 0;
+  -webkit-transform-origin: 0 0 0;
+  transform-origin: 0 0 0;
+  -webkit-transition: all 0.35s ease 0s;
+  -moz-transition: all 0.35s ease 0s;
+  -o-transition: all 0.35s ease 0s;
+  transition: all 0.35s ease 0s;
+  visibility: hidden;
+  opacity: 0;
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 0px;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: rgba(0, 0, 0, 0.15) 0px 0px 100px;
+  text-align: left;
+}
+
+.site-header .ourexceldental-menu .menu-item .sub-menu li a {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  padding: 8px 20px;
+  white-space: nowrap;
+  display: inline-block;
+  width: 100%;
+  border-radius: 40px;
+  transition: all 0.3s;
+  -moz-transition: all 0.3s;
+  -webkit-transition: all 0.3s;
+  -ms-transition: all 0.3s;
+}
+
+.site-header .ourexceldental-menu .menu-item .sub-menu li a:hover {
+  background: #2E58EB;
+  color: #fff;
+}
+
+.site-header .header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.header-dropdown-menu {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0px;
+  padding: 12px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: rgba(0, 0, 0, 0.15) 0px 0px 100px;
+  opacity: 0;
+  visibility: hidden;
+  transition: .3s ease;
+}
+
+.header-dropdown:hover .header-dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+}
+
+.header-dropdown-menu a {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  padding: 8px 20px;
+  white-space: nowrap;
+  display: inline-block;
+  width: 100%;
+  border-radius: 40px;
+  transition: all 0.3s;
+  -moz-transition: all 0.3s;
+  -webkit-transition: all 0.3s;
+  -ms-transition: all 0.3s;
+}
+
+.header-dropdown-menu a:hover {
+  background: #2E58EB;
+  color: #fff;
+}
+
+.no-click>a {
+  pointer-events: none;
+}
+
+@media only screen and (min-width: 992px) {
+  .ourexceldental-menu .menu-item:hover .sub-menu {
+    opacity: 1;
+    visibility: visible;
+    -ms-transform: scaleY(1);
+    -webkit-transform: scaleY(1);
+    transform: scaleY(1);
+  }
+}

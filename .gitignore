@@ -1,0 +1,45 @@
+# WordPress uploads
+wp-content/uploads/
+
+# WordPress config
+wp-config.php
+
+# Cache
+wp-content/cache/
+wp-content/wflogs/
+wp-content/upgrade/
+
+# Backup files
+*.zip
+*.sql
+*.gz
+
+# Logs
+*.log
+error_log
+debug.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Node
+node_modules/
+
+# Composer
+vendor/
+
+# Environment files
+.env
+.env.local
+
+# XAMPP temp files
+xampp/
+
+# Elementor cache
+wp-content/uploads/elementor/css/
+wp-content/uploads/elementor/google-fonts/
