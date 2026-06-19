@@ -17,7 +17,16 @@ get_header();
 
 <section class="cpy-80px bg-light">
     <div class="container">
-        <div class="service-list">
+        <div class="text-center">
+            <div class="section-small-title">Our Best Dental Services</div>
+            <h1 class="section-title">Dental Services</h1>
+            <p class="mb-0">Regular dental visits are essential to make sure oral health problems — from tooth decay to
+                oral cancer — are detected and treated in a timely manner. At our office, your oral health is our
+                paramount concern. We want to make sure your teeth stay healthy, function well and look great! From
+                regular cleanings and exams to advanced restorative treatments, all of your routine dental needs can be
+                met right here.</p>
+        </div>
+        <div class="service-list service-page-list cmt-40px">
             <?php
             $args = [
                 'post_type' => 'services',
@@ -28,7 +37,10 @@ get_header();
                         'value' => '1',
                         'compare' => '='
                     ]
-                ]
+                ],
+                'meta_key' => 'service_order',
+                'orderby' => 'meta_value_num',
+                'order' => 'ASC'
             ];
             $services = new WP_Query($args);
             if ($services->have_posts()):

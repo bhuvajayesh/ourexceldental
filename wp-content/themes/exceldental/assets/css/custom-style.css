@@ -199,6 +199,10 @@ ul {
   margin-bottom: 16px;
 }
 
+.section-title span {
+  color: #2E58EB;
+}
+
 .default-btn-theme {
   background: linear-gradient(253.58deg, #37BEB0 1.55%, #2E58EB 66.84%);
   position: relative;
@@ -239,8 +243,55 @@ ul {
   justify-content: center;
 }
 
+.default-btn-transparent {
+  background: transparent;
+  position: relative;
+  padding: 12px 24px;
+  z-index: 1;
+  font-size: 16px;
+  font-weight: 600;
+  color: #2E58EB;
+  display: inline-block;
+  text-decoration: none;
+  border-radius: 50px;
+  border: 1px solid #2E58EB;
+}
+
+.default-btn-transparent:hover {
+  background: #2E58EB;
+  color: #ffffff;
+}
+
+.default-btn-white {
+  background: #ffffff;
+  position: relative;
+  padding: 13px 24px;
+  z-index: 1;
+  font-size: 16px;
+  font-weight: 600;
+  color: #2E58EB;
+  display: inline-block;
+  text-decoration: none;
+  border-radius: 50px;
+  border: none;
+}
+
+.btn-transparent-white {
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+.btn-transparent-white:hover {
+  border-color: #2E58EB;
+}
+
 .link-btn-theme {
   font-weight: 500;
+}
+
+.fw-20-600 {
+  font-size: 20px;
+  font-weight: 600;
 }
 
 .flex-1 {
@@ -837,4 +888,270 @@ ul {
 
 .text-image-fix {
   max-width: 785px;
+}
+
+.location-contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.location-contact-info li {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.location-contact-info li span {
+  width: 48px;
+  height: 48px;
+  background: #FFFFFF;
+  border: 1px solid #DCEDFE;
+  box-shadow: 0px 8px 16px rgba(46, 88, 235, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: #2E58EB;
+  font-size: 18px;
+}
+
+.location-rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin: 12px 0 16px 0;
+}
+
+.location-rating .rating-stars {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.location-rating .rating-stars i {
+  color: #F57C00;
+  font-size: 18px;
+}
+
+.location-rating .rating-number {
+  min-width: 40px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #19417C;
+  text-align: center;
+}
+
+.office-gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.office-gallery-item {
+  overflow: hidden;
+  border-radius: 24px;
+}
+
+.office-gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Large Images */
+.office-gallery-item:first-child,
+.office-gallery-item:last-child {
+  grid-column: span 2;
+}
+
+.location-service-card {
+  padding: 16px;
+  background: #FFFFFF;
+  border: 1px solid #DCEDFE;
+  box-shadow: 0px 6px 16px rgba(46, 88, 235, 0.06);
+  border-radius: 16px;
+  display: inline-block;
+}
+
+.location-service-card .service-icon {
+  width: 48px;
+  height: 48px;
+  background: #2E58EB;
+  box-shadow: 0px 6px 16px rgba(46, 88, 235, 0.4);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.location-service-card h3 {
+  margin: 20px 0 8px 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #19417C;
+}
+
+.location-service-card p {
+  margin: 0px;
+  font-size: 14px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.location-cta {
+  gap: 40px;
+}
+
+.cta-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 24px;
+  height: 100%;
+}
+
+.cta-card-info {
+  padding: 57px 40px 57px 0px;
+  width: 50%;
+  margin-left: auto;
+  position: relative;
+}
+
+.cta-card-info h2 {
+  font-size: 42px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.cta-card-info p {
+  font-size: 18px;
+  font-weight: 500;
+  margin: 16px 0 28px 0;
+  color: #ffffff;
+}
+
+.finance-section {
+  background: url(../images/finance-bg.webp) no-repeat;
+  background-size: cover;
+  padding: 42px 0;
+}
+
+.finance-title {
+  font-size: 32px;
+  font-weight: bold;
+  color: #19417C;
+  margin: 4px 0 24px 0;
+}
+
+.finance-btn {
+  min-width: 200px;
+  text-align: center;
+}
+
+.pay-later-bg {
+  background: url(../images/new-patients-bg.png) no-repeat;
+  background-size: cover;
+  border-radius: 24px;
+  padding-left: 120px;
+}
+
+.pay-later-bg p {
+  font-size: 24px;
+  margin-bottom: 40px;
+}
+
+.facilities-section {
+  background: url(../images/excel-dental-difference.webp) no-repeat;
+  background-size: cover;
+}
+
+.facilities-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.facilities-list li {
+  display: flex;
+  align-items: center;
+  padding: 8px;
+  gap: 12px;
+  background: rgba(0, 0, 0, 0.24);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 50px;
+}
+
+.facilities-list li span {
+  font-size: 18px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.map-hours-section .map-wrapper iframe {
+  width: 100%;
+  height: 574px;
+  border-radius: 24px;
+}
+
+.map-hours-section .hours-box {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  width: 480px;
+  height: calc(100% - 48px);
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.48);
+  border-radius: 16px;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+.map-hours-section .hours-box h3 {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.hours-box .hours-list {
+  margin: 24px 0;
+}
+
+.hours-box .hours-list li {
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.24);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 18px;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.hours-box .hours-list li:last-child {
+  border-bottom: 0px;
+}
+
+.hours-box .hours-note {
+  padding: 11px 16px;
+  background: rgba(0, 0, 0, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 40px;
+  font-weight: 500;
+  text-align: center;
+  color: #FFFFFF;
+}
+
+.service-page-list .service-card {
+  grid-column: span 2;
+}
+
+.service-page-list .service-card:nth-child(7),
+.service-page-list .service-card:nth-child(8) {
+  grid-column: span 3;
 }
